@@ -39,7 +39,7 @@ const weddingConfig = {
       tagline: 'The wedding ceremony uniting two families',
       date: '10 January 2027',
       day: 'Sunday',
-      time: '11:00 PM Onwards',
+      time: '11:00 AM Onwards',
       venue: 'Defence Orchard, DHA',
       address: 'Defence Orchard, DHA, Multan, Punjab, Pakistan',
       mapsUrl: 'https://maps.google.com/?q=Defence+Orchard+DHA+Multan',
